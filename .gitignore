@@ -4,6 +4,7 @@ repos/
 # Obsidian: persönlicher Arbeitsstand
 .obsidian/workspace.json
 .obsidian/workspace-mobile.json
+.obsidian/plugins/
 .obsidian/cache/
 
 # Sonstiges

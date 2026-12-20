@@ -91,7 +91,8 @@ Links immer relativ als Markdown-Link schreiben (`[Gras](../world/Gras.md)`), ni
 - Startseite: `HOME.md`. Lesezeichen: Startseite, INDEX, PROMPTS, Vault-Karte.
 - Vorlage für neue Notizen: `start/Vorlagen/Thema.md` (Kern-Plugin „Vorlagen“ ist aktiv).
 - `.obsidian/workspace.json` ist persönlich und wird nicht zu Git hochgeladen. Alles andere in `.obsidian/` gehört ins Repo.
-- Keine Community-Plugins nötig — der Vault nutzt nur Kern-Plugins (Datei-Explorer, Suche, Graph, Backlinks, Canvas, Lesezeichen, Vorlagen, Gliederung).
+- Kern-Plugins: Datei-Explorer, Suche, Graph, Backlinks, Canvas, Lesezeichen, Vorlagen, Gliederung.
+- **Community-Plugin Galaxy View** (3D-Graph, `longwind1984/galaxy-view`, Version 0.7.0, MIT): liegt lokal unter `.obsidian/plugins/galaxy-view/` und ist in `.obsidian/community-plugins.json` aktiviert. Öffnen über das Orbit-Symbol in der linken Leiste oder den Befehl „Open Galaxy View“ (deutsch: „Galaxy View öffnen“). Die Plugin-Dateien sind in `.gitignore` und nicht auf GitHub. Farbgruppen übernimmt Galaxy View aus `.obsidian/graph.json` („Import 2D colors“).
 
 ## Git und GitHub
 
