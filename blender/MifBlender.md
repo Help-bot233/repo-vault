@@ -21,13 +21,13 @@ Lizenz: Add-on MIT; MCP-Server eigene Lizenz (gratis, kein Open Source); Blender
 Version 1.5.5 (laut `LICENSE.txt` im Repo) · Stand: Commit `08e091d`, 11.12.2026 · Lokal: `repos/MifBlender` · Quellen-Notiz: [MifBlender](../quellen/MifBlender.md)
 
 > [!info] Auf einen Blick
-> - **Was:** Verbindet eine KI-App (Claude Code, Codex, Cursor und andere MCP-Clients) mit einem **laufenden** Blender. 737 typisierte Werkzeuge (`bl_*`).
+> - **Was:** Verbindet eine KI-App (Claude Code, Codex, Cursor und andere MCP-Clients) mit einem **laufenden** Blender. 741 typisierte Werkzeuge (`bl_*`).
 > - **Voraussetzung:** Blender 3.6 bis 5.3, Windows oder macOS, MCP-Client, `uv`.
 > - **Einrichten nur auf Wunsch:** Das Setup ändert Client-Konfigurationen.
 
 ## Was das ist
 
-MifBlender verbindet eine KI-App mit einem **laufenden** Blender. Es gibt 737 typisierte Werkzeuge (`bl_*`): Modellieren, Skulptieren, Materialien und UVs, Rigging, Animation, Simulation, Rendern und Compositing sowie Mesh-Prüfungen.
+MifBlender verbindet eine KI-App mit einem **laufenden** Blender. Es gibt 741 typisierte Werkzeuge (`bl_*`): Modellieren, Skulptieren, Materialien und UVs, Rigging, Animation, Simulation, Rendern und Compositing sowie Mesh-Prüfungen.
 
 Jeder Aufruf wird geprüft und danach zurückgelesen. Jeder Aufruf ist ein Undo-Schritt. Die KI kann sich das Ergebnis als Bild ansehen und ein Render gegen ein Referenzbild vergleichen (`bl_compare_to_reference`).
 
@@ -59,7 +59,7 @@ Werkzeuge, die `execute_blender_code` heißen, gehören zu einem anderen Blender
 
 ## Arbeiten damit
 
-- Standard (`lean`) lädt nur `find_tools`, `mif_call` und `run_python` und sucht den Rest bei Bedarf. Für alle 737 Werkzeuge `MIF_TOOL_PACKS=blender` setzen (33 Pakete, auch einzeln benennbar).
+- Standard (`lean`) lädt nur `find_tools`, `mif_call` und `run_python` und sucht den Rest bei Bedarf. Für alle 741 Werkzeuge `MIF_TOOL_PACKS=blender` setzen (33 Pakete, auch einzeln benennbar).
 - Zuerst `bl_status` aufrufen, um Verbindung und Blender-Version zu prüfen.
 - Für die Modellqualität gilt [Form und Zusammenhalt](Form-und-Zusammenhalt.md): erst die echte Form, dann Farbe, Material, Licht, Extras, Kamera — und jeder Teil muss auf Kontakt sitzen.
 - Ergebnis nach jedem Schritt als Bild zurückholen und gegen das echte Vorbild prüfen.

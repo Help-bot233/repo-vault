@@ -17,7 +17,7 @@ aliases: [Skill-Paket, blender-skills, 95 Skills]
 # Blender-Skill-Paket
 
 Repo: https://github.com/arjun988/blender-skills · MIT
-Version 1.3.0 (10.07.2026), 95 Skills, 175+ Referenzdateien
+Version 1.3.0 (10.07.2026), 95 Skills, 175 Referenzdateien
 Stand: Commit `7b6c2b1`, 10.12.2026 · Lokal: `repos/blender-skills` · Quellen-Notiz: [blender-skills](../quellen/blender-skills.md)
 
 > [!info] Auf einen Blick

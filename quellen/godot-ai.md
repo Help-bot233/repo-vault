@@ -19,7 +19,7 @@ aliases: [godot-ai]
 
 **Thema:** [Godot-Editor live — Godot AI](../godot/Live-Editor.md) · **Repo:** https://github.com/hi-godot/godot-ai · **Lokal:** `repos/godot-ai`
 
-MCP-Server und Editor-Add-on für einen live laufenden Godot-Editor: Szenen, Knoten, Skripte, Signale, UI, Materialien, Animation, Partikel. 46 Werkzeuge, 120+ Operationen.
+MCP-Server und Editor-Add-on für einen live laufenden Godot-Editor: Szenen, Knoten, Skripte, Signale, UI, Materialien, Animation, Partikel. 47 Werkzeuge, 205 Operationen.
 
 | Feld | Wert |
 |---|---|
