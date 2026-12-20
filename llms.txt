@@ -1,0 +1,44 @@
+# Repo-Vault
+
+> Gemeinsame Wissensbasis für KI-Agenten: Godot-Welten, Vegetation, Blender, Shader, Live-Editoren und optionale Extras. Jede Themendatei nennt Quelle, Lizenz, Stand, Grenzen und einen fertigen Prompt.
+
+Pfad: D:\Freebuff Vault\Repo-Vault · GitHub: https://github.com/eliasdietz010-creator/repo-vault
+
+## Start
+
+- [AGENTS.md](AGENTS.md): verbindliche Regeln für jede KI
+- [INDEX.md](INDEX.md): Wege-Tabelle Aufgabe → Themendatei
+- [PROMPTS.md](PROMPTS.md): fertige Prompts zum Kopieren
+- [HOME.md](HOME.md): Startseite und Karte (Obsidian)
+
+## Themen
+
+- [Gras](world/Gras.md): GodotGrass — MultiMesh-Gras, Wind, Clumping, Tile-LOD (Godot 4.3)
+- [Bäume](world/Baeume.md): Cosmo Tree Gen — prozedurale Bäume, Presets, LOD, GLB-Export (Godot 4.6+)
+- [Ozean](world/Ozean.md): GodotOceanWaves — FFT-Wellen, Schaum, Sprühnebel (Godot 4.3)
+- [Wolken](world/Wolken.md): Sunshine Clouds 2 — volumetrische Wolken (Godot 4.4+)
+- [Flüsse](world/Fluesse.md): Waterways — Fluss-Meshes, Flowmap, Schaum, Buoyant
+- [Streuen](world/Streuen.md): Spatial Gardener — Pflanzen mit dem Pinsel verteilen (Godot 4.2+)
+- [Physik](world/Physik.md): Godot Rapier Physics — Physik ersetzen, Flüssigkeiten, Determinismus
+- [Form und Zusammenhalt](blender/Form-und-Zusammenhalt.md): Projektregel für Blender-Modelle (jedes Teil auf Kontakt)
+- [Skill-Paket](blender/Skill-Paket.md): 95 Blender-Skills, Produktionsstandards, Godot-Export
+- [MifBlender](blender/MifBlender.md): KI live in Blender (MCP)
+- [GLSL-Studien](shaders/GLSL-Studien.md): Shader- und Materialstudien als Vorlage
+- [Live-Editor](godot/Live-Editor.md): Godot AI — KI live im Godot-Editor (MCP, Godot 4.7+)
+
+## Extras (optional)
+
+- [WickedEngine](extras/WickedEngine.md): C++-3D-Engine, Rendering-Vorlage
+- [Jolt Physics](extras/JoltPhysics.md): C++-Physikbibliothek 5.7.0
+- [Material Maker](extras/Material-Maker.md): prozedurale PBR-Texturen (App 1.8)
+- [Recast Navigation](extras/Recast-Navigation.md): Navmesh und Wegfindung in C++
+- [ozz-animation](extras/ozz-animation.md): C++-Skelettanimation 0.17.0
+- [Terrain3D](extras/Terrain3D.md): Terrain für Godot 4.5+ (nicht Brandung 4.3)
+- [Effekseer](extras/Effekseer.md): Partikel-Editor und Runtime
+
+## Quellen und Pflege
+
+- [Repo-Liste](quellen/00-Repo-Liste.md): alle 18 Repos mit Commit, Lizenz, Klon-Pfad
+- [Godot-Versionen](start/Godot-Versionen.md)
+- [Quellen und Lizenzen](start/Quellen-und-Lizenzen.md)
+- [Pflege](start/Pflege.md): neues Thema oder Repo aufnehmen

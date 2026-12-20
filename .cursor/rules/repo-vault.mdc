@@ -1,0 +1,14 @@
+---
+description: Repo-Vault — Regeln für Godot, Blender, Shader und optionale Extras
+alwaysApply: true
+---
+
+# Repo-Vault
+
+Die Wissensbasis liegt unter `D:\Freebuff Vault\Repo-Vault` (GitHub: https://github.com/eliasdietz010-creator/repo-vault).
+
+1. Lies zuerst `AGENTS.md` (verbindliche Regeln) und `INDEX.md` (Wege-Tabelle).
+2. Lies die passende Themendatei vollständig, bevor du baust oder etwas behauptest.
+3. Nutze nur belegte Werte, Pfade und Versionen aus dem Vault oder aus `repos/`.
+4. Installiere nichts ohne Auftrag. Extras in `extras/` nur bei passender Aufgabe.
+5. Nenne am Ende Quelle (Repo, Dateipfad, Lizenz) und was du geprüft hast.

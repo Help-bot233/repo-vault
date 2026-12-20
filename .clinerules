@@ -1,0 +1,9 @@
+# Repo-Vault — Regeln
+
+Lies zuerst `AGENTS.md` und `INDEX.md` unter `D:\Freebuff Vault\Repo-Vault` (GitHub: https://github.com/eliasdietz010-creator/repo-vault), dann die passende Themendatei vollständig.
+
+- Nur belegte Werte, Pfade und Versionen aus dem Vault oder aus `repos/` nutzen. Nichts erfinden.
+- Nichts installieren oder ändern, was der Nutzer nicht verlangt.
+- `extras/` nur bei passender Aufgabe. `repos/` ist fremder Code (nur lesen).
+- Quelle nennen (Repo, Dateipfad, Lizenz) und Ergebnis prüfen.
+- Vollständige Regeln: `AGENTS.md`.
