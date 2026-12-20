@@ -1,0 +1,10 @@
+{
+  "alwaysUpdateLinks": true,
+  "useMarkdownLinks": true,
+  "newLinkFormat": "relative",
+  "defaultViewMode": "preview",
+  "showInlineTitle": true,
+  "propertiesInDocument": "visible",
+  "readableLineLength": true,
+  "promptDelete": true
+}
