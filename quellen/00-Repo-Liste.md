@@ -20,7 +20,7 @@ Alle Klone liegen unter `repos/` (nicht auf GitHub, siehe `.gitignore`). Stand: 
 | [`repos/godot_spatial_gardener`](../world/Streuen.md) · [Notiz](godot_spatial_gardener.md) | dreadpon/godot_spatial_gardener | `77b822f` | MIT | Pflanzen mit dem Pinsel verteilen (Godot 4.2+) |
 | [`repos/godot-rapier-physics`](../world/Physik.md) · [Notiz](godot-rapier-physics.md) | appsinacup/godot-rapier-physics | `d65ee51` | MIT | Physik ersetzen, Flüssigkeiten, Determinismus |
 | [`repos/MifBlender`](../blender/MifBlender.md) · [Notiz](MifBlender.md) | mifsopo1/MifBlender | `08e091d` | Add-on MIT; Server eigene Lizenz | KI live in Blender (MCP) |
-| [`repos/blender-skills`](../blender/Skill-Paket.md) · [Notiz](blender-skills.md) | arjun988/blender-skills | `7b6c2b1` | MIT | 95 Blender-Skills, 175+ Referenzen |
+| [`repos/blender-skills`](../blender/Skill-Paket.md) · [Notiz](blender-skills.md) | arjun988/blender-skills | `7b6c2b1` | MIT | 95 Blender-Skills, 175 Referenzen |
 | [`repos/cosmo_tree_gen`](../world/Baeume.md) · [Notiz](cosmo_tree_gen.md) | FrogCosmonaut/cosmo_tree_gen | `33d6dc8` | MIT | Bäume prozedural bauen (Godot 4.6+) |
 | [`repos/glsl-studies`](../shaders/GLSL-Studien.md) · [Notiz](glsl-studies.md) | gokayfem/glsl-studies | `fbd8580` | MIT | 653 Shader-Studien + 347 Showcases (1.000 Studien) |
 | [`repos/godot-ai`](../godot/Live-Editor.md) · [Notiz](godot-ai.md) | hi-godot/godot-ai | `8e8408d` | MIT | KI live im Godot-Editor (Godot 4.7+) |
