@@ -19,7 +19,7 @@ aliases: [blender-skills]
 
 **Thema:** [Blender-Skill-Paket](../blender/Skill-Paket.md) · **Repo:** https://github.com/arjun988/blender-skills · **Lokal:** `repos/blender-skills`
 
-Paket aus 95 Markdown-Skills und 175+ Referenzdateien für Blender mit BlenderMCP (Claude Code, Cursor, Codex, Kiro): Planung, Modellierung, Material, UV, Optimierung, Export, QA.
+Paket aus 95 Markdown-Skills und 175 Referenzdateien für Blender mit BlenderMCP (Claude Code, Cursor, Codex, Kiro): Planung, Modellierung, Material, UV, Optimierung, Export, QA.
 
 | Feld | Wert |
 |---|---|

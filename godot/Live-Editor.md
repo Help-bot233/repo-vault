@@ -27,9 +27,9 @@ Stand: Commit `8e8408d`, 14.12.2026 · Lokal: `repos/godot-ai` · Quellen-Notiz:
 
 ## Was das ist
 
-Godot AI verbindet einen MCP-Client mit einem **live laufenden Godot-Editor**. Die KI kann Szenen aufbauen, Knoten und Skripte bearbeiten und prüfen, Signale verdrahten und UI, Materialien, Animation, Partikel, Kameras und Umgebungen einrichten — 46 Werkzeuge, 120+ Operationen. GDScript wird vollständig unterstützt (prüfen, hot-reloaden, anhängen, gliedern). C# ist nur Text: schreiben und gliedern, aber nicht bauen und keine Compiler-Fehler melden; Anhängen braucht einen .NET-Editor-Build.
+Godot AI verbindet einen MCP-Client mit einem **live laufenden Godot-Editor**. Die KI kann Szenen aufbauen, Knoten und Skripte bearbeiten und prüfen, Signale verdrahten und UI, Materialien, Animation, Partikel, Kameras und Umgebungen einrichten — 47 Werkzeuge, 205 Operationen. GDScript wird vollständig unterstützt (prüfen, hot-reloaden, anhängen, gliedern). C# ist nur Text: schreiben und gliedern, aber nicht bauen und keine Compiler-Fehler melden; Anhängen braucht einen .NET-Editor-Build.
 
-Ablauf: MCP-Client → `godot-ai attach` (stdio) → Python-Server (Port 8000) → Editor-Plugin (WebSocket, Port 9500, nur lokal). Beide Verbindungen nutzen rotierende Berechtigungen. Ein bloßer `http://127.0.0.1:8000/mcp`-Eintrag kann sich nicht anmelden — immer den vom Dock erzeugten Befehl verwenden.
+Ablauf: MCP-Client → `godot-ai attach` (stdio) → Python-Server (HTTP; Neuinstallationen nutzen Port 8642, Upgrades behalten ihren gespeicherten Port) → Editor-Plugin (WebSocket, Port 9500, nur lokal). Beide Verbindungen nutzen getrennte, rotierende Berechtigungen. Ein bloßer `http://127.0.0.1:8642/mcp`-Eintrag kann sich nicht anmelden — immer den vom Dock erzeugten Befehl verwenden.
 
 ## Aufbau des Repos
 

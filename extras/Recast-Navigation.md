@@ -55,7 +55,7 @@ Einzelnes Navmesh: einfach, statisch. Gekacheltes Navmesh: unterstützt Re-Bakin
 
 - C++98-kompatibler Compiler reicht; keine Abhängigkeiten.
 - Build über CMake oder die Projektdateien; Anleitung in `Docs/_2_BuildingAndIntegrating.md`.
-- Einstieg zum Lernen: `RecastDemo/Source/Sample_SoloMesh.cpp` (Navmesh bauen), `NavMeshTesterTool.cpp` (Pfade mit Detour).
+- Einstieg zum Lernen: `RecastDemo/Source/Sample_SoloMesh.cpp` (Navmesh bauen), `Tool_NavMeshTester.cpp` (Pfade mit Detour).
 - Doku: https://recastnav.com (aus den Quellen und `Docs/` erzeugt).
 
 ## Grenzen
