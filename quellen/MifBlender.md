@@ -19,7 +19,7 @@ aliases: [MifBlender]
 
 **Thema:** [MifBlender — KI live in Blender](../blender/MifBlender.md) · **Repo:** https://github.com/mifsopo1/MifBlender · **Lokal:** `repos/MifBlender`
 
-Verbindet MCP-KI-Clients mit einem laufenden Blender: 737 typisierte Werkzeuge (bl_*), Undo pro Aufruf, Bild-Rückmeldung, Vergleich mit Referenzbild. Läuft lokal mit eigenem Token.
+Verbindet MCP-KI-Clients mit einem laufenden Blender: 741 typisierte Werkzeuge (bl_*), Undo pro Aufruf, Bild-Rückmeldung, Vergleich mit Referenzbild. Läuft lokal mit eigenem Token.
 
 | Feld | Wert |
 |---|---|

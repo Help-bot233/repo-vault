@@ -51,7 +51,7 @@ Jede Dimension liefert eine Export- und eine Editor-Bibliothek; Godot wählt aut
 
 ```toml
 [dependencies]
-godot-rapier = { git = "https://github.com/appsinacup/godot-rapier-physics.git", tag = "v0.36.1", features = ["single-dim2"] }
+godot-rapier = { git = "https://github.com/appsinacup/godot-rapier-physics.git", tag = "v0.36.2", features = ["single-dim2"] }
 ```
 
 Feature-Sets der gelieferten Builds: 2D = `single-dim2`, `serde-serialize`, `parallel`, `experimental-threads`, genau ein API-Feature (`api-4-4` … `api-4-7`); 3D analog mit `single-dim3`. Für Web/Emscripten zusätzlich `experimental-wasm` (mit Threads) oder `experimental-wasm-nothreads`. Wer Rapier in eine eigene GDExtension einbaut, muss dessen `ExtensionLibrary`-Init-Stufen weiterleiten (Vorbild im README) und darf das Standalone-Add-on nicht gleichzeitig laden (doppelte Klassenregistrierung).

@@ -13,7 +13,7 @@ Drei Bausteine für Blender-Arbeit. Für jedes Modell gilt die Projektregel [For
 |---|---|---|
 | [Form und Zusammenhalt](Form-und-Zusammenhalt.md) | Projektregel für jedes Blender-Modell: echte Form, Kontakt, Material, Licht, Kamera | Projektregel |
 | [Skill-Paket](Skill-Paket.md) | 95 Blender-Skills mit Referenzen, Produktionsstandards, Godot-Export | arjun988/blender-skills |
-| [MifBlender](MifBlender.md) | KI live in einem laufenden Blender steuern (MCP, 737 Werkzeuge) | mifsopo1/MifBlender |
+| [MifBlender](MifBlender.md) | KI live in einem laufenden Blender steuern (MCP, 741 Werkzeuge) | mifsopo1/MifBlender |
 
 ## Reihenfolge
 
