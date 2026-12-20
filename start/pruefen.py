@@ -7,6 +7,7 @@ Exit-Code 0 = alles in Ordnung, 1 = Fehler gefunden.
 import json
 import os
 import re
+import subprocess
 import sys
 from urllib.parse import unquote
 
@@ -81,7 +82,6 @@ for base, dirs, files in os.walk(ROOT):
 md_files.sort()
 
 NOTES_DIRS = ('start/', 'world/', 'blender/', 'shaders/', 'godot/', 'extras/', 'quellen/')
-TOPIC_DIRS = ('world/', 'blender/', 'shaders/', 'godot/', 'extras/')
 
 
 def parse_frontmatter(text, rel):
@@ -116,6 +116,31 @@ def strip_code(text):
     return '\n'.join(out)
 
 
+def check_prompt(rel, body, required):
+    if '## Prompt' not in body:
+        if required:
+            err('Abschnitt ## Prompt fehlt: ' + rel)
+        return
+    blocks = re.findall(r'```(?:text)?\n(.*?)```', body.split('## Prompt', 1)[1], re.S)
+    if not blocks:
+        err('Prompt-Codeblock fehlt: ' + rel)
+    elif 'Repo-Vault' not in blocks[0] or len(blocks[0]) < 250:
+        err('Prompt zu kurz oder ohne Vault-Bezug: ' + rel)
+
+
+def git_head(name):
+    repo_dir = os.path.join(ROOT, 'repos', name)
+    try:
+        out = subprocess.run(['git', '-C', repo_dir, 'log', '-1', '--format=%h|%cs'],
+                             capture_output=True, text=True, timeout=30)
+        if out.returncode == 0 and '|' in out.stdout:
+            sha, date = out.stdout.strip().split('|', 1)
+            return sha, date
+    except Exception:
+        pass
+    return None
+
+
 LINK_RE = re.compile(r'\[[^\]]*\]\(([^)]+)\)')
 link_targets = {}
 
@@ -144,6 +169,7 @@ def check_links(rel, text):
 
 
 topic_files, source_files = [], []
+fm_by_rel = {}
 for rel in md_files:
     text = read(rel)
     if not rel.startswith('start/Vorlagen/'):
@@ -154,6 +180,7 @@ for rel in md_files:
     if fm is None:
         err('Frontmatter fehlt: ' + rel)
         continue
+    fm_by_rel[rel] = fm
     for k in ('typ', 'titel', 'tags'):
         if not fm.get(k):
             err('Frontmatter-Feld %s fehlt: %s' % (k, rel))
@@ -167,14 +194,7 @@ for rel in md_files:
             err('commit muss in Anfuehrungszeichen stehen: ' + rel)
         if typ == 'extra' and fm.get('extra') != 'true':
             err('extra: true fehlt bei Extra-Thema: ' + rel)
-        if '## Prompt' not in body:
-            err('Abschnitt ## Prompt fehlt: ' + rel)
-        else:
-            blocks = re.findall(r'```(?:text)?\n(.*?)```', body.split('## Prompt', 1)[1], re.S)
-            if not blocks:
-                err('Prompt-Codeblock fehlt: ' + rel)
-            elif 'Repo-Vault' not in blocks[0] or len(blocks[0]) < 250:
-                err('Prompt zu kurz oder ohne Vault-Bezug: ' + rel)
+        check_prompt(rel, body, True)
     elif typ == 'quelle':
         source_files.append(rel)
         for k in ('repo_url', 'thema', 'lokal'):
@@ -183,7 +203,9 @@ for rel in md_files:
         thema = fm.get('thema', '')
         if thema and not exists(thema):
             err('Quellen-Notiz zeigt auf fehlende Themendatei: %s -> %s' % (rel, thema))
-    elif typ not in ('start', 'uebersicht'):
+    elif typ == 'start':
+        check_prompt(rel, body, False)
+    elif typ != 'uebersicht':
         err('Unbekannter typ %s in %s' % (typ, rel))
 
 for rel in topic_files:
@@ -198,6 +220,52 @@ for rel in source_files:
         err('Repo-Liste nennt Quelle nicht: ' + name)
     if not re.search(r'^' + re.escape(name) + r' \| [0-9a-f]{7} \|', commits, re.M):
         err('COMMITS.txt-Eintrag fehlt oder falsch: ' + name)
+
+
+# --- Konsistenz: Themendatei <-> Quellen-Notiz <-> Repo-Liste <-> COMMITS.txt <-> Klon ---
+def unq(value):
+    return (value or '').strip().strip('"')
+
+
+source_by_thema = {}
+for rel in source_files:
+    thema = unq(fm_by_rel[rel].get('thema'))
+    if thema:
+        source_by_thema[thema] = rel
+
+for rel in topic_files:
+    fm = fm_by_rel[rel]
+    repo = unq(fm.get('repo'))
+    commit = unq(fm.get('commit'))
+    stand = unq(fm.get('stand'))
+    name = unq(fm.get('lokal')).replace('repos/', '')
+    qrel = source_by_thema.get(rel)
+    if not qrel:
+        err('Quellen-Notiz fehlt fuer: ' + rel)
+    else:
+        q = fm_by_rel[qrel]
+        for k in ('repo', 'repo_url', 'commit', 'stand', 'extra'):
+            if unq(fm.get(k)) != unq(q.get(k)):
+                err('Widerspruch %s: %s (%s) gegen %s (%s)' % (k, rel, unq(fm.get(k)), qrel, unq(q.get(k))))
+        if not unq(fm.get('lizenz')).startswith(unq(q.get('lizenz')) or '?'):
+            err('Widerspruch lizenz: %s gegen %s' % (rel, qrel))
+    if ('`' + commit + '`') not in liste:
+        err('Repo-Liste nennt Commit nicht: %s (%s)' % (name, commit))
+    if ('| ' + repo + ' |') not in liste:
+        err('Repo-Liste nennt Repo nicht: ' + repo)
+    line = re.search(r'^' + re.escape(name) + r' \| (.*)$', commits, re.M)
+    if not line:
+        err('COMMITS.txt-Zeile fehlt: ' + name)
+    else:
+        parts = [x.strip() for x in line.group(1).split('|')]
+        if len(parts) != 2 or parts[0] != commit or parts[1] != stand:
+            err('COMMITS.txt weicht ab: %s (%s, erwartet %s %s)' % (name, line.group(1), commit, stand))
+    if os.path.isdir(os.path.join(ROOT, 'repos')):
+        head = git_head(name)
+        if head is None:
+            err('Klon fehlt oder ist kein Git-Repo: repos/' + name)
+        elif head[0] != commit or head[1] != stand:
+            err('Klon %s steht auf %s %s, Vault nennt %s %s' % (name, head[0], head[1], commit, stand))
 
 OLD_FILES = [
     'COMMITS.txt', 'world/README.md', 'world/clouds.md', 'world/grass.md', 'world/ocean.md',
