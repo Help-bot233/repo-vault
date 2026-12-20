@@ -1,0 +1,14 @@
+# Fremder Quellcode: lokale Klone der 18 Repos (nicht auf GitHub)
+repos/
+
+# Obsidian: persönlicher Arbeitsstand
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache/
+
+# Sonstiges
+.trash/
+*.tmp
+~$*
+Thumbs.db
+.DS_Store
