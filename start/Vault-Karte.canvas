@@ -38,7 +38,7 @@
     {"id": "a000000000000066", "type": "file", "file": "extras/ozz-animation.md", "x": 1840, "y": 620, "width": 300, "height": 110},
     {"id": "a000000000000067", "type": "file", "file": "extras/Terrain3D.md", "x": 1520, "y": 750, "width": 300, "height": 110},
     {"id": "a000000000000068", "type": "file", "file": "extras/Effekseer.md", "x": 1840, "y": 750, "width": 300, "height": 110},
-    {"id": "a000000000000072", "type": "text", "text": "## Auf einen Blick\n\n- **18 Repos:** 11 Standard, 7 optionale Extras\n- **19 Prompts:** 12 Standard (inkl. Blender-Regel) + 7 Extras, alle im Abschnitt „Prompt“\n- **Quellcode:** lokal unter `repos/<Name>/` (nicht auf GitHub)\n- **GitHub:** https://github.com/eliasdietz010-creator/repo-vault\n- **Lokal:** `D:\\Freebuff Vault\\Repo-Vault`\n\n> [!warning] Extras nur lesen und nennen, wenn die Aufgabe genau dazu passt.\n\nPrüfen: `python start/pruefen.py`", "x": 1480, "y": 980, "width": 700, "height": 420}
+    {"id": "a000000000000072", "type": "text", "text": "## Auf einen Blick\n\n- **18 Repos:** 11 Standard, 7 optionale Extras\n- **Prompts:** 19 Themen-Prompts (12 Standard, 7 Extras), dazu der Extras-Prüf-Prompt und die Vorlage\n- **Quellcode:** lokal unter `repos/<Name>/` (nicht auf GitHub)\n- **GitHub:** https://github.com/eliasdietz010-creator/repo-vault\n- **Lokal:** `D:\\Freebuff Vault\\Repo-Vault`\n\n> [!warning] Extras nur lesen und nennen, wenn die Aufgabe genau dazu passt.\n\nPrüfen: `python start/pruefen.py`", "x": 1480, "y": 980, "width": 700, "height": 420}
   ],
   "edges": []
 }
