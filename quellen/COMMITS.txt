@@ -14,5 +14,5 @@ ozz-animation | 744eb9d | 2026-08-01
 recastnavigation | 9f4ce64 | 2026-02-27
 SunshineClouds2 | a73a80b | 2026-09-05
 Terrain3D | ea9067b | 2026-12-15
-Waterways | cd2e219 | 2026-08-22
+Waterways | cd2e219 | 2022-08-22
 WickedEngine | 24ce1c5 | 2026-12-16
