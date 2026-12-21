@@ -94,9 +94,9 @@ Links immer relativ als Markdown-Link schreiben (`[Gras](../world/Gras.md)`), ni
 - Kern-Plugins: Datei-Explorer, Suche, Graph, Backlinks, Canvas, Lesezeichen, Vorlagen, Gliederung.
 - **Community-Plugin Galaxy View** (eigenes Canvas-Plugin für diesen Vault, Plugin-ID `galaxy-view`, Version 1.0.0): liegt lokal unter `.obsidian/plugins/galaxy-view/` und ist in `.obsidian/community-plugins.json` aktiviert. Öffnen über das Orbit-Symbol in der linken Leiste oder den Befehl „Galaxy View öffnen“. Die Plugin-Dateien sind in `.gitignore` und nicht auf GitHub.
   - **Ansicht:** leuchtende Spiralgalaxie mit 8 beschrifteten Clustern: START (Gold; Wurzel, `start/`, Vault-Karte), BLENDER (Orange), SHADER (Violett), GODOT (Blau), EXTRAS (Pink), WELT (Grün), QUELLEN (Cyan) und REPOS (helles Außenband, 406 Notizen). Mit REPOS zeigt das HUD 463 Notizen, ohne REPOS 57 Notizen in 7 Clustern.
-  - **Farben:** dieselbe Palette wie die Farbgruppen in `.obsidian/graph.json`.
-  - **Bedienung:** Cluster-Label anklicken zoomt heran und öffnet die Notizliste. Stern anklicken öffnet die Notiz in einem eigenen Tab. Über einem Stern zeigt der Tooltip Titel, Ordner und Verbindungen. Ziehen schwenkt, Mausrad zoomt, Doppelklick, `Esc` oder `Pos1` setzen die Ansicht zurück.
-  - **Einstellungen:** REPOS ein- oder ausblenden, Rotation an/aus, Rotationsgeschwindigkeit und Bedienhinweis. Sie liegen in `.obsidian/plugins/galaxy-view/data.json` (nicht auf GitHub).
+  - **Farben:** Die 7 Ordner-Cluster nutzen dieselbe Palette wie die Farbgruppen in `.obsidian/graph.json`; REPOS ist hellblau.
+  - **Bedienung:** Cluster-Label anklicken zoomt heran und öffnet die Notizliste. Stern anklicken öffnet die Notiz in einem wiederverwendeten Tab. Über einem Stern zeigt der Tooltip Titel, Dateityp, Cluster und Pfad; seine Verbindungen leuchten als Linien auf. Ziehen dreht die Galaxie um die Mitte und kippt sie nach oben oder unten. `Shift`+Ziehen verschiebt die Ansicht, das Mausrad zoomt auf den Punkt unter dem Zeiger. Beim Zoomen zeigt ein Kreis am nächsten Stern den Dateityp (Textdatei/Markdown oder Canvas) und den Titel. Doppelklick, `Esc` oder `Pos1` setzen Zoom, Verschiebung und Kippung zurück.
+  - **Einstellungen:** REPOS ein- oder ausblenden, Rotation an/aus, Rotationstempo (Regler) und Bedienhinweis. Sie liegen in `.obsidian/plugins/galaxy-view/data.json` (nicht auf GitHub).
 
 ## Git und GitHub
 
