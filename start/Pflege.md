@@ -92,7 +92,11 @@ Links immer relativ als Markdown-Link schreiben (`[Gras](../world/Gras.md)`), ni
 - Vorlage für neue Notizen: `start/Vorlagen/Thema.md` (Kern-Plugin „Vorlagen“ ist aktiv).
 - `.obsidian/workspace.json` ist persönlich und wird nicht zu Git hochgeladen. Alles andere in `.obsidian/` gehört ins Repo.
 - Kern-Plugins: Datei-Explorer, Suche, Graph, Backlinks, Canvas, Lesezeichen, Vorlagen, Gliederung.
-- **Community-Plugin Galaxy View** (3D-Graph, `longwind1984/galaxy-view`, Version 0.7.0, MIT): liegt lokal unter `.obsidian/plugins/galaxy-view/` und ist in `.obsidian/community-plugins.json` aktiviert. Öffnen über das Orbit-Symbol in der linken Leiste oder den Befehl „Open Galaxy View“ (deutsch: „Galaxy View öffnen“). Die Plugin-Dateien sind in `.gitignore` und nicht auf GitHub. Farbgruppen übernimmt Galaxy View aus `.obsidian/graph.json` („Import 2D colors“).
+- **Community-Plugin Galaxy View** (eigenes Canvas-Plugin für diesen Vault, Plugin-ID `galaxy-view`, Version 1.0.0): liegt lokal unter `.obsidian/plugins/galaxy-view/` und ist in `.obsidian/community-plugins.json` aktiviert. Öffnen über das Orbit-Symbol in der linken Leiste oder den Befehl „Galaxy View öffnen“. Die Plugin-Dateien sind in `.gitignore` und nicht auf GitHub.
+  - **Ansicht:** leuchtende Spiralgalaxie mit 8 beschrifteten Clustern: START (Gold; Wurzel, `start/`, Vault-Karte), BLENDER (Orange), SHADER (Violett), GODOT (Blau), EXTRAS (Pink), WELT (Grün), QUELLEN (Cyan) und REPOS (helles Außenband, 406 Notizen). Mit REPOS zeigt das HUD 463 Notizen, ohne REPOS 57 Notizen in 7 Clustern.
+  - **Farben:** dieselbe Palette wie die Farbgruppen in `.obsidian/graph.json`.
+  - **Bedienung:** Cluster-Label anklicken zoomt heran und öffnet die Notizliste. Stern anklicken öffnet die Notiz in einem eigenen Tab. Über einem Stern zeigt der Tooltip Titel, Ordner und Verbindungen. Ziehen schwenkt, Mausrad zoomt, Doppelklick, `Esc` oder `Pos1` setzen die Ansicht zurück.
+  - **Einstellungen:** REPOS ein- oder ausblenden, Rotation an/aus, Rotationsgeschwindigkeit und Bedienhinweis. Sie liegen in `.obsidian/plugins/galaxy-view/data.json` (nicht auf GitHub).
 
 ## Git und GitHub
 

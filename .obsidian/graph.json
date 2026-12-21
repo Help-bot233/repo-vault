@@ -11,49 +11,49 @@
       "query": "path:world",
       "color": {
         "a": 1,
-        "rgb": 6989903
+        "rgb": 3993722
       }
     },
     {
       "query": "path:blender",
       "color": {
         "a": 1,
-        "rgb": 14252874
+        "rgb": 16747039
       }
     },
     {
       "query": "path:shaders",
       "color": {
         "a": 1,
-        "rgb": 9403353
+        "rgb": 11037695
       }
     },
     {
       "query": "path:godot",
       "color": {
         "a": 1,
-        "rgb": 4890585
+        "rgb": 3114751
       }
     },
     {
       "query": "path:extras",
       "color": {
         "a": 1,
-        "rgb": 10135224
+        "rgb": 16732058
       }
     },
     {
       "query": "path:quellen",
       "color": {
         "a": 1,
-        "rgb": 14263361
+        "rgb": 2090218
       }
     },
     {
       "query": "path:start",
       "color": {
         "a": 1,
-        "rgb": 14722136
+        "rgb": 16765286
       }
     }
   ],
